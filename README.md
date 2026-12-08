@@ -1,12 +1,12 @@
-# 30 Card Hand
+# Card Hand Limit
 
-A Slay the Spire 2 mod that raises the combat hand limit to 30 by default. You can set it to any value from 10 to 60. Large hands use multiple rows with controller navigation between rows.
+A Slay the Spire 2 mod that raises the combat hand limit to 30 by default. You can set it to any value from 10 to 60. Large hands use multiple rows with controller navigation between rows. Previously known as 30 Card Hand.
 
 [Install from Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3853098720)
 
 ## Settings and co-op
 
-Install [BaseLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3737335127) 3.4.9 or later. To change the limit in-game, enable the optional [RitsuLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3747602295) and open **Mod Settings → 30 Card Hand → Maximum cards in hand**.
+Install [BaseLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3737335127) 3.4.9 or later. To change the limit in-game, enable the optional [RitsuLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3747602295) and open **Mod Settings → Card Hand Limit → Maximum cards in hand**.
 
 In solo play, the new limit applies as soon as you save the setting. In co-op, the host sets the shared limit and can update it during a fight. The update applies to everyone at the next safe point in the shared action queue. All players need the same mod version. Lowering the limit keeps cards already in hand.
 

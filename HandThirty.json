@@ -1,6 +1,6 @@
 {
   "id": "HandThirty",
-  "name": "30 Card Hand",
+  "name": "Card Hand Limit",
   "author": "Local mod",
   "description": "Adds a configurable combat hand limit (30 by default), host synchronization in co-op and a multirow layout.",
   "version": "1.2.1",

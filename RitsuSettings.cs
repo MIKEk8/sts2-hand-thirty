@@ -15,6 +15,7 @@ internal static class RitsuSettings
     private const string SettingsNamespace = "STS2RitsuLib.Settings.";
     private const string SettingId = "max_cards";
     private const string ModId = "HandThirty";
+    private const string DisplayName = "Card Hand Limit";
     private static Func<int>? _readCap;
     private static Action<int>? _saveCap;
 
@@ -115,8 +116,8 @@ internal static class RitsuSettings
 
         Action<object> configurePage = page =>
         {
-            pageType.GetMethod("WithTitle")!.Invoke(page, new[] { Text("30 Card Hand") });
-            pageType.GetMethod("WithModDisplayName")!.Invoke(page, new[] { Text("30 Card Hand") });
+            pageType.GetMethod("WithTitle")!.Invoke(page, new[] { Text(DisplayName) });
+            pageType.GetMethod("WithModDisplayName")!.Invoke(page, new[] { Text(DisplayName) });
             pageType.GetMethod("AddSection")!.Invoke(page, new object[] { "combat", configureSection });
         };
         var register = GetType("ModSettingsRegistry").GetMethod(
