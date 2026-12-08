@@ -1,0 +1,5 @@
+/bin/
+/obj/
+/.vs/
+/installed-v*-backup/
+*.save
