@@ -15,7 +15,7 @@ namespace HandThirty;
 public static class Mod
 {
     internal const string Id = "HandThirty";
-    internal const string Version = "1.2.1";
+    internal const string Version = "1.2.2";
     private const string PatchOwner = "local.sts2.handthirty";
 
     private static WeakReference<ICombatState>? _lastLoggedCombat;

@@ -3,7 +3,7 @@
   "name": "Card Hand Limit",
   "author": "Local mod",
   "description": "Adds a configurable combat hand limit (30 by default), host synchronization in co-op and a multirow layout.",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "has_pck": false,
   "has_dll": true,
   "min_game_version": "0.114.0",
